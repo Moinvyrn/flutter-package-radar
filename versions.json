@@ -1,0 +1,250 @@
+{
+ "app_settings": {
+  "date": "2026-11-30",
+  "version": "9.1.0"
+ },
+ "bloc": {
+  "date": "2026-12-07",
+  "version": "9.2.3"
+ },
+ "cached_network_image": {
+  "date": "2026-12-16",
+  "version": "4.1.2"
+ },
+ "camera": {
+  "date": "2026-10-27",
+  "version": "0.12.2"
+ },
+ "cloud_firestore": {
+  "date": "2026-12-14",
+  "version": "7.3.0"
+ },
+ "cupertino_icons": {
+  "date": "2026-09-29",
+  "version": "2.0.0"
+ },
+ "dartz": {
+  "date": "2021-12-03",
+  "version": "0.10.1"
+ },
+ "date_time": {
+  "date": "2025-05-21",
+  "version": "0.12.0"
+ },
+ "dio": {
+  "date": "2026-09-04",
+  "version": "5.11.1"
+ },
+ "equatable": {
+  "date": "2026-09-15",
+  "version": "3.0.0"
+ },
+ "external_path": {
+  "date": "2026-11-24",
+  "version": "3.1.0"
+ },
+ "fast_equatable": {
+  "date": "2026-12-14",
+  "version": "3.0.0"
+ },
+ "firebase_analytics": {
+  "date": "2026-12-14",
+  "version": "13.2.0"
+ },
+ "firebase_auth": {
+  "date": "2026-12-14",
+  "version": "7.2.0"
+ },
+ "firebase_core": {
+  "date": "2026-12-14",
+  "version": "5.3.0"
+ },
+ "firebase_database": {
+  "date": "2026-12-14",
+  "version": "13.2.0"
+ },
+ "firebase_messaging": {
+  "date": "2026-12-14",
+  "version": "17.2.0"
+ },
+ "firebase_storage": {
+  "date": "2026-12-14",
+  "version": "14.2.0"
+ },
+ "flutter_bloc": {
+  "date": "2026-12-16",
+  "version": "9.1.4"
+ },
+ "flutter_custom_clippers": {
+  "date": "2022-12-23",
+  "version": "2.1.0"
+ },
+ "flutter_launcher_icons": {
+  "date": "2025-06-10",
+  "version": "0.14.4"
+ },
+ "flutter_lints": {
+  "date": "2025-05-27",
+  "version": "6.0.0"
+ },
+ "flutter_local_notifications": {
+  "date": "2026-12-15",
+  "version": "23.2.0"
+ },
+ "flutter_secure_storage": {
+  "date": "2026-09-16",
+  "version": "11.2.0"
+ },
+ "flutter_slidable": {
+  "date": "2026-12-24",
+  "version": "5.3.0"
+ },
+ "flutter_speed_dial": {
+  "date": "2026-11-16",
+  "version": "8.0.0"
+ },
+ "fluttertoast": {
+  "date": "2026-11-20",
+  "version": "10.0.3"
+ },
+ "font_awesome_flutter": {
+  "date": "2026-03-09",
+  "version": "11.0.0"
+ },
+ "gap": {
+  "date": "2026-12-25",
+  "version": "3.1.1"
+ },
+ "geocoding": {
+  "date": "2026-12-08",
+  "version": "5.1.0"
+ },
+ "geolocator": {
+  "date": "2026-12-07",
+  "version": "14.2.0"
+ },
+ "get": {
+  "date": "2025-11-24",
+  "version": "4.7.3"
+ },
+ "glossy": {
+  "date": "2025-01-06",
+  "version": "0.0.5"
+ },
+ "google_fonts": {
+  "date": "2026-09-28",
+  "version": "9.0.0"
+ },
+ "google_mobile_ads": {
+  "date": "2026-12-09",
+  "version": "9.3.0"
+ },
+ "google_nav_bar": {
+  "date": "2024-10-28",
+  "version": "5.0.7"
+ },
+ "google_sign_in": {
+  "date": "2025-09-17",
+  "version": "7.2.0"
+ },
+ "googleapis": {
+  "date": "2026-11-12",
+  "version": "19.0.0"
+ },
+ "googleapis_auth": {
+  "date": "2026-12-02",
+  "version": "2.4.0"
+ },
+ "http": {
+  "date": "2026-12-10",
+  "version": "1.7.0"
+ },
+ "iconsax": {
+  "date": "2021-07-18",
+  "version": "0.0.8"
+ },
+ "image": {
+  "date": "2026-12-26",
+  "version": "4.15.1"
+ },
+ "image_picker": {
+  "date": "2026-10-06",
+  "version": "1.2.4"
+ },
+ "intl": {
+  "date": "2026-06-25",
+  "version": "0.20.3"
+ },
+ "lottie": {
+  "date": "2026-11-02",
+  "version": "3.8.2"
+ },
+ "material_design_icons_flutter": {
+  "date": "2023-06-09",
+  "version": "7.0.7296"
+ },
+ "material_ui": {
+  "date": "2026-12-14",
+  "version": "1.14.0"
+ },
+ "media_scanner": {
+  "date": "2026-03-08",
+  "version": "2.2.1"
+ },
+ "modal_progress_hud_nsn": {
+  "date": "2024-01-21",
+  "version": "0.5.1"
+ },
+ "permission_handler": {
+  "date": "2026-12-07",
+  "version": "13.1.1"
+ },
+ "provider": {
+  "date": "2026-12-10",
+  "version": "6.1.6"
+ },
+ "rxdart": {
+  "date": "2024-06-14",
+  "version": "0.28.0"
+ },
+ "sensors_plus": {
+  "date": "2026-10-01",
+  "version": "7.1.1"
+ },
+ "share_plus": {
+  "date": "2026-10-01",
+  "version": "13.3.1"
+ },
+ "shared_preferences": {
+  "date": "2026-10-05",
+  "version": "2.5.6"
+ },
+ "shimmer": {
+  "date": "2026-08-21",
+  "version": "4.0.0"
+ },
+ "smooth_page_indicator": {
+  "date": "2026-08-21",
+  "version": "3.0.0"
+ },
+ "url_launcher": {
+  "date": "2026-10-02",
+  "version": "6.3.3"
+ },
+ "uuid": {
+  "date": "2026-12-09",
+  "version": "4.7.0"
+ },
+ "webview_flutter": {
+  "date": "2026-07-07",
+  "version": "4.14.1"
+ },
+ "webview_flutter_android": {
+  "date": "2026-08-28",
+  "version": "4.14.1"
+ },
+ "youtube_player_flutter": {
+  "date": "2026-11-21",
+  "version": "11.0.0"
+ }
+}
